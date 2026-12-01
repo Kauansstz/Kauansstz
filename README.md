@@ -281,11 +281,11 @@ Select a repository to learn more:
 
 ### [06] RustVault
 
-> `README não encontrado`
+[📖 Ler README](https://github.com/Kauansstz/RustVault#readme)
 
 ### [07] BootCamp2026
 
-> `README não encontrado`
+[📖 Ler README](https://github.com/Kauansstz/BootCamp2026#readme)
 
 ### [08] Assistente_Virtual
 
@@ -293,23 +293,23 @@ Select a repository to learn more:
 
 ### [09] Gerenciamento-de-Pedidos-de-Loja-Online
 
-> `README não encontrado`
+[📖 Ler README](https://github.com/Kauansstz/Gerenciamento-de-Pedidos-de-Loja-Online#readme)
 
 ### [10] gerenciador_tarefa
 
-> `README não encontrado`
+[📖 Ler README](https://github.com/Kauansstz/gerenciador_tarefa#readme)
 
 ### [11] system_of_employees
 
-> `README não encontrado`
+[📖 Ler README](https://github.com/Kauansstz/system_of_employees#readme)
 
 ### [12] bot_mail
 
-> `README não encontrado`
+[📖 Ler README](https://github.com/Kauansstz/bot_mail#readme)
 
 ### [13] bot_telegram
 
-> `README não encontrado`
+[📖 Ler README](https://github.com/Kauansstz/bot_telegram#readme)
 <!-- PROJECTS:END -->
 
 ---
